@@ -137,7 +137,7 @@ Academy and learning ecosystem affiliations listed in my professional profile:
 
 <!-- metrics:start -->
 
-Public repositories: **2864** · Followers: **1470**
+Public repositories: **2864** · Followers: **1471**
 
 - **[Privacy-Lock-App](https://github.com/indrajithbandara/Privacy-Lock-App)**
   - Open issues & PRs: 10 · Stars: 1
