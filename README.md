@@ -160,7 +160,7 @@ Account created: **2016-10-21**
   - See check results
 - **[indrajithbandara.github.io](https://github.com/indrajithbandara/indrajithbandara.github.io)**
   - [No latest stable release reported](https://github.com/indrajithbandara/indrajithbandara.github.io/releases)
-  - All reported checks passed
+  - Pending
 
 Check results are not a security or production-readiness guarantee.
 
