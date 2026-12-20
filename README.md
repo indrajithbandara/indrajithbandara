@@ -8,7 +8,7 @@
 
 <img src="assets/terminal-mobile.svg" alt="Modern Terminal — Indrajith Bandara" width="360">
 
-[Portfolio](https://indrajithbandara.is-a.dev/) · [LinkedIn](https://www.linkedin.com/in/indrajithbandara) · [Repositories](https://github.com/indrajithbandara?tab=repositories)
+[Portfolio](https://indrajithbandara.is-a.dev/) · [LinkedIn](https://www.linkedin.com/in/indrajithbandara) · [ResearchGate](https://www.researchgate.net/profile/Indrajith-Bandara-2) · [Repositories](https://github.com/indrajithbandara?tab=repositories)
 
 </div>
 
@@ -188,6 +188,7 @@ The skyline visualizes GitHub calendar activity; counts may include private cont
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/indrajithbandara)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/indrajithbandara)
+[![ResearchGate](https://img.shields.io/badge/ResearchGate-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Indrajith-Bandara-2)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/HeyIndrajith)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@IndrajithBandara)
 [![Dev.to](https://img.shields.io/badge/Dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/indrajithbandara)
